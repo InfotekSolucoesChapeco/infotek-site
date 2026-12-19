@@ -994,7 +994,7 @@
           <div class="grid-2">
             <div class="field">
               <label for="cfgWhatsappNumber">WhatsApp que receberá os orçamentos</label>
-              <input id="cfgWhatsappNumber" type="text" placeholder="Ex.: 5549991204177">
+              <input id="cfgWhatsappNumber" type="text" placeholder="Ex.: 5554999043392">
             </div>
             <div class="field">
               <label for="cfgFacebookLink">Link do Facebook</label>
@@ -1057,7 +1057,7 @@
       adminUser: "Dyas",
       adminPassword: "021283",
       adminSavePassword: "290895",
-      social: { whatsapp: "5549991204177", facebook: "#", instagram: "#" },
+      social: { whatsapp: "5554999043392", facebook: "#", instagram: "#" },
       brands: ["Acer","Dell","Samsung","Lenovo","Avel"],
       cpus: ["Intel Core i3","Intel Core i5","Intel Core i7","Ryzen 3","Ryzen 5"],
       generationsByCpu: {
@@ -1140,7 +1140,7 @@
     function updateTopLinks(){
       const facebook = (config.social.facebook || "").trim();
       const instagram = (config.social.instagram || "").trim();
-      const whatsappNumber = (config.social.whatsapp || "5549991204177").trim();
+      const whatsappNumber = (config.social.whatsapp || "5554999043392").trim();
       const msg = encodeURIComponent("Olá vim pelo site e gostaria de informações.");
       const whatsappUrl = "https://wa.me/" + whatsappNumber + "?text=" + msg;
 
@@ -1345,7 +1345,7 @@
         showBudgetNotice("Selecione ao menos um serviço antes de enviar o orçamento.", true);
         return;
       }
-      const target = config.social.whatsapp || "5549991204177";
+      const target = config.social.whatsapp || "5554999043392";
       registerWhatsappOrder();
       renderDashboard();
       window.open("https://wa.me/" + target + "?text=" + encodeURIComponent(buildWhatsappMessage()), "_blank");
@@ -1515,7 +1515,7 @@
 
     function saveLinks(){
       if(!requireAdminSavePassword()) return;
-      config.social.whatsapp = el("cfgWhatsappNumber").value.trim() || "5549991204177";
+      config.social.whatsapp = el("cfgWhatsappNumber").value.trim() || "5554999043392";
       config.social.facebook = el("cfgFacebookLink").value.trim();
       config.social.instagram = el("cfgInstagramLink").value.trim();
       saveConfig();
