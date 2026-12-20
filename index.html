@@ -554,6 +554,67 @@
       body{background-attachment:scroll}
     }
 
+
+    /* === PRÉVIA: topo enxuto + upgrade (não publicado) === */
+    .top-left-group{flex-direction:row!important;align-items:center!important;justify-content:space-between;gap:12px}
+    .brand{order:-1;min-width:0}
+    .brand-logo{width:52px!important;height:52px!important}
+    .brand-text h1{font-size:1.02rem!important;white-space:normal;line-height:1.15}
+    .brand-text p{font-size:.8rem!important;white-space:normal}
+    .socials-left{gap:8px!important;flex:0 0 auto}
+    .social-logo{width:38px!important;height:38px!important}
+    .social-logo svg{width:19px!important;height:19px!important}
+    .nav{padding:10px 0!important}
+    .hero{padding:14px 0 12px!important}
+    .hero-card{border-radius:24px}
+    .hero-compact{padding:20px 18px 16px;position:relative}
+    .hero-compact .eyebrow{margin-bottom:10px;padding:7px 11px;font-size:.78rem}
+    .hero-compact h2{margin:0 0 8px;font-size:clamp(1.55rem,6.5vw,2.6rem);line-height:1.05;letter-spacing:-1px;max-width:22ch}
+    .hero-compact .hero-lead{margin:0;color:var(--muted);font-size:.96rem;line-height:1.45}
+    .quick-services{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0;padding:0;list-style:none}
+    .quick-services li{padding:7px 10px;border-radius:999px;border:1px solid rgba(97,220,255,.2);background:rgba(255,255,255,.04);font-size:.8rem;font-weight:800;color:#dff3ff}
+    .hero-actions-compact{display:grid;grid-template-columns:1fr;margin-top:16px}
+    .hero-actions-compact .btn{display:flex;align-items:center;justify-content:center;text-align:center;padding:17px 14px;font-size:1.02rem}
+    .btn-upgrade{color:#101822;background:linear-gradient(135deg,#ffd56a,#e9b736);border:0}
+    .btn-upgrade small{display:block;font-size:.76rem;font-weight:800;opacity:.85;margin-top:2px}
+    .trust-line{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.07);color:#dff3ff;font-size:.8rem;font-weight:800}
+    .trust-line span{white-space:nowrap}
+    .trust-line i{color:var(--green);font-style:normal}
+    /* Modal upgrade */
+    .upgrade-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:flex-end;justify-content:center;background:rgba(2,6,12,.78);backdrop-filter:blur(8px);padding:0}
+    .upgrade-modal.open{display:flex}
+    .upgrade-sheet{width:min(680px,100%);max-height:94vh;overflow:auto;background:linear-gradient(180deg,#0b1d3d,#07111f);border:1px solid rgba(97,220,255,.25);border-radius:26px 26px 0 0;padding:20px 18px 18px;box-shadow:var(--shadow),var(--neon)}
+    @media(min-width:700px){.upgrade-modal{align-items:center;padding:18px}.upgrade-sheet{border-radius:26px}}
+    .upgrade-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+    .upgrade-head h3{margin:0;font-size:1.45rem;letter-spacing:-.5px}
+    .upgrade-head p{margin:6px 0 0;color:var(--muted);font-size:.92rem;line-height:1.45}
+    .upgrade-close{flex:0 0 auto;width:42px;height:42px;border-radius:12px;border:1px solid rgba(97,220,255,.2);background:#0f2347;color:#fff;font-size:1.25rem;cursor:pointer}
+    .gift-banner{margin:16px 0 14px;padding:13px 14px;border-radius:16px;background:linear-gradient(135deg,rgba(34,197,94,.22),rgba(97,220,255,.12));border:1px solid rgba(34,197,94,.45);font-weight:900;line-height:1.4}
+    .gift-banner small{display:block;color:#d9ecff;font-weight:700;margin-top:2px}
+    .upgrade-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+    .upgrade-tab{border:1px solid rgba(97,220,255,.22);background:#0b1b37;color:#dbeafe;padding:13px 10px;border-radius:14px;cursor:pointer;font-weight:900}
+    .upgrade-tab.active{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;border-color:transparent}
+    .upgrade-group{display:none}
+    .upgrade-group.active{display:grid;gap:10px}
+    .upgrade-card{position:relative;width:100%;text-align:left;cursor:pointer;color:var(--text);border:1px solid rgba(97,220,255,.18);background:#09182f;border-radius:18px;padding:15px 16px;transition:.18s ease}
+    .upgrade-card:hover{transform:translateY(-1px)}
+    .upgrade-card.selected{border-color:var(--gold);background:linear-gradient(180deg,#12305f,#0d2550);box-shadow:0 0 0 2px rgba(242,193,78,.35),var(--neon)}
+    .upgrade-card .uc-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+    .upgrade-card strong{font-size:1.08rem;color:#fff}
+    .upgrade-card .uc-price{font-size:1.28rem;font-weight:950;color:#fff;white-space:nowrap}
+    .upgrade-card .uc-sub{margin-top:5px;color:#d8e9ff;font-size:.9rem;line-height:1.45}
+    .uc-gift{display:inline-block;margin-top:9px;padding:6px 9px;border-radius:999px;background:rgba(34,197,94,.18);border:1px solid rgba(34,197,94,.45);color:#bbf7d0;font-size:.76rem;font-weight:900}
+    .uc-popular{position:absolute;top:-9px;right:14px;padding:5px 9px;border-radius:999px;background:linear-gradient(135deg,#ffd56a,#e9b736);color:#101822;font-size:.68rem;font-weight:950}
+    .upgrade-note{margin:12px 2px 0;color:var(--muted);font-size:.82rem;line-height:1.45}
+    .upgrade-cta{display:block;margin-top:16px;text-align:center;padding:16px 14px;border-radius:16px;background:#16a34a;color:#fff;font-weight:950;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+    .upgrade-cta small{display:block;font-weight:700;font-size:.8rem;opacity:.92;margin-top:3px}
+    @media(max-width:520px){
+      .brand-text p{display:none}
+      .hero-compact{padding:17px 15px 14px}
+      .hero-actions-compact .btn{font-size:.9rem;padding:14px 8px}
+      .trust-line{font-size:.74rem;gap:5px 10px}
+    }
+
   </style>
 </head>
 <body>
@@ -579,7 +640,7 @@
         </div>
         <div class="brand-text">
           <h1>Infotek Soluções Assistência Técnica</h1>
-          <p>Auto orçamento profissional com envio direto ao técnico responsável</p>
+          <p>Chapecó – SC • Retirada combinada</p>
         </div>
       </div>
     </div>
@@ -590,45 +651,99 @@
   <section class="hero">
     <div class="container">
       <div class="hero-card">
-        <div class="hero-grid">
-          <div>
-            <div class="eyebrow">⚡ Orçamento rápido • retirada combinada • atendimento profissional</div>
-            <h2>Seu notebook precisa de reparo sem perder tempo.</h2>
-            <p>Faça o auto orçamento online, veja os valores dos serviços e envie tudo diretamente para análise do técnico responsável. Atendimento claro, rápido e com horário combinado para retirada.</p>
+        <div class="hero-compact">
+          <div class="eyebrow">⚡ Orçamento rápido • retirada combinada</div>
+          <h2>Notebook lento ou quebrado? A gente resolve.</h2>
+          <p class="hero-lead">Escolha o serviço, veja o preço e chame no WhatsApp — sem perder tempo.</p>
 
-            <div class="hero-actions">
-              <a href="#orcamento" class="btn btn-primary">Fazer orçamento agora</a>
-              <a id="heroWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-secondary">Falar no WhatsApp</a>
-            </div>
+          <ul class="quick-services" aria-label="Serviços principais">
+            <li>Carcaça e dobradiças</li>
+            <li>Placa-mãe / microsolda</li>
+            <li>Formatação</li>
+            <li>Upgrade SSD e RAM</li>
+          </ul>
 
-            <div class="hero-badges">
-              <div class="badge"><i>✓</i> Mais de 1000 manutenções feitas</div>
-              <div class="badge"><i>★</i> 5 estrelas de avaliação</div>
-              <div class="badge"><i>✔</i> Qualidade e garantia</div>
-            </div>
+          <div class="hero-actions-compact">
+            <button type="button" class="btn btn-upgrade" id="openUpgradeBtn" aria-haspopup="dialog">
+              <span>🚀 Fazer upgrade<small>SSD ou memória RAM + formatação inclusa • limpeza e pasta térmica de brinde</small></span>
+            </button>
           </div>
 
-          <div class="hero-panel">
-            <h3>O que você encontra aqui</h3>
-            <div class="hero-list">
-              <div class="hero-item">
-                <div class="hero-dot">1</div>
-                <div><strong>Orçamento rápido</strong>Selecione marca, processador, geração e serviços.</div>
-              </div>
-              <div class="hero-item">
-                <div class="hero-dot">2</div>
-                <div><strong>Retirada informada</strong>Preencha nome, WhatsApp, endereço, bairro e horário.</div>
-              </div>
-              <div class="hero-item">
-                <div class="hero-dot">3</div>
-                <div><strong>Envio direto</strong>O orçamento é enviado ao número configurado na área administrativa.</div>
-              </div>
-            </div>
+          <div class="trust-line" aria-label="Selos de confiança">
+            <span><i>✓</i> +1000 manutenções</span>
+            <span><i>★</i> 5 estrelas</span>
+            <span><i>✔</i> Qualidade e garantia</span>
           </div>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- PRÉVIA: modal de upgrade -->
+  <div class="upgrade-modal" id="upgradeModal" role="dialog" aria-modal="true" aria-labelledby="upgradeTitle" aria-hidden="true">
+    <div class="upgrade-sheet">
+      <div class="upgrade-head">
+        <div>
+          <h3 id="upgradeTitle">🚀 Fazer upgrade</h3>
+          <p>Preço fechado: peça + instalação + <strong>formatação inclusa</strong>. Escolha uma opção:</p>
+        </div>
+        <button type="button" class="upgrade-close" id="closeUpgradeBtn" aria-label="Fechar">×</button>
+      </div>
+
+      <div class="gift-banner">🎁 Brinde no fechamento do upgrade
+        <small>Limpeza interna + troca de pasta térmica, sem custo extra.</small>
+      </div>
+
+      <div class="upgrade-tabs" role="tablist" aria-label="Tipo de upgrade">
+        <button type="button" class="upgrade-tab active" data-upgrade-tab="ssd" role="tab" aria-selected="true">SSD</button>
+        <button type="button" class="upgrade-tab" data-upgrade-tab="ram" role="tab" aria-selected="false">Memória RAM</button>
+      </div>
+
+      <div class="upgrade-group active" id="upgradeGroupSsd">
+        <button type="button" class="upgrade-card" data-upgrade-name="SSD 120 GB" data-upgrade-price="290">
+          <span class="uc-top"><strong>SSD 120 GB</strong><span class="uc-price">R$ 290</span></span>
+          <span class="uc-sub">+ formatação inclusa</span><br>
+          <span class="uc-gift">🎁 Limpeza interna + pasta térmica de brinde</span>
+        </button>
+        <button type="button" class="upgrade-card selected" data-upgrade-name="SSD 240 GB" data-upgrade-price="390">
+          <span class="uc-popular">MAIS PEDIDO</span>
+          <span class="uc-top"><strong>SSD 240 GB</strong><span class="uc-price">R$ 390</span></span>
+          <span class="uc-sub">+ formatação inclusa</span><br>
+          <span class="uc-gift">🎁 Limpeza interna + pasta térmica de brinde</span>
+        </button>
+        <button type="button" class="upgrade-card" data-upgrade-name="SSD 480 GB" data-upgrade-price="590">
+          <span class="uc-top"><strong>SSD 480 GB</strong><span class="uc-price">R$ 590</span></span>
+          <span class="uc-sub">+ formatação inclusa</span><br>
+          <span class="uc-gift">🎁 Limpeza interna + pasta térmica de brinde</span>
+        </button>
+      </div>
+
+      <div class="upgrade-group" id="upgradeGroupRam">
+        <button type="button" class="upgrade-card" data-upgrade-name="Memória RAM 4 GB" data-upgrade-price="240">
+          <span class="uc-top"><strong>Memória RAM 4 GB</strong><span class="uc-price">R$ 240</span></span>
+          <span class="uc-sub">+ formatação inclusa</span><br>
+          <span class="uc-gift">🎁 Limpeza interna + pasta térmica de brinde</span>
+        </button>
+        <button type="button" class="upgrade-card" data-upgrade-name="Memória RAM 8 GB" data-upgrade-price="340">
+          <span class="uc-top"><strong>Memória RAM 8 GB</strong><span class="uc-price">R$ 340</span></span>
+          <span class="uc-sub">+ formatação inclusa</span><br>
+          <span class="uc-gift">🎁 Limpeza interna + pasta térmica de brinde</span>
+        </button>
+        <button type="button" class="upgrade-card" data-upgrade-name="Memória RAM 16 GB" data-upgrade-price="590">
+          <span class="uc-top"><strong>Memória RAM 16 GB</strong><span class="uc-price">R$ 590</span></span>
+          <span class="uc-sub">+ formatação inclusa</span><br>
+          <span class="uc-gift">🎁 Limpeza interna + pasta térmica de brinde</span>
+        </button>
+      </div>
+
+      <p class="upgrade-note">A compatibilidade da peça com o seu notebook é confirmada no WhatsApp antes do fechamento.</p>
+
+      <a class="upgrade-cta" id="upgradeWhatsappBtn" href="#" target="_blank" rel="noopener">
+        💬 Fechar no WhatsApp
+        <small id="upgradeCtaSummary">SSD 240 GB + formatação • R$ 390 • limpeza e pasta térmica de brinde</small>
+      </a>
+    </div>
+  </div>
 
   <section class="panel">
         <div class="section-head">
@@ -1165,7 +1280,6 @@
       applyLink("instagramTop", instagram);
       applyLink("whatsappTop", whatsappUrl);
 
-      if(el("heroWhatsappBtn")) el("heroWhatsappBtn").href = whatsappUrl;
       if(el("ctaWhatsBtn")) el("ctaWhatsBtn").href = whatsappUrl;
       if(el("mobileWhatsBtn")) el("mobileWhatsBtn").href = whatsappUrl;
     }
@@ -1765,7 +1879,70 @@
     validateStep2();
   </script>
 <style>body{padding-bottom:84px}</style>
-    <a href="https://wa.me/5554999043392?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Infotek%20Solu%C3%A7%C3%B5es%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp" style="position:fixed;left:14px;right:14px;bottom:14px;z-index:999;background:#16a34a;color:#fff;text-align:center;padding:15px;border-radius:14px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.45)">💬 Pedir orçamento no WhatsApp</a>
+<a href="https://wa.me/5554999043392?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Infotek%20Solu%C3%A7%C3%B5es%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp" style="position:fixed;left:14px;right:14px;bottom:14px;z-index:999;background:#16a34a;color:#fff;text-align:center;padding:15px;border-radius:14px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.45)">💬 Pedir orçamento no WhatsApp</a>
+
+<script>
+(function(){
+  var modal = document.getElementById('upgradeModal');
+  var openBtn = document.getElementById('openUpgradeBtn');
+  var closeBtn = document.getElementById('closeUpgradeBtn');
+  var cta = document.getElementById('upgradeWhatsappBtn');
+  var summary = document.getElementById('upgradeCtaSummary');
+  if(!modal || !openBtn || !cta) return;
+
+  function updateCta(card){
+    var name = card.getAttribute('data-upgrade-name');
+    var price = card.getAttribute('data-upgrade-price');
+    var msg = 'Olá! Quero o upgrade ' + name + ' + formatação por R$ ' + price +
+      ', com limpeza interna e troca de pasta térmica de brinde. Vim pelo site.';
+    cta.href = 'https://wa.me/5554999043392?text=' + encodeURIComponent(msg);
+    if(summary) summary.textContent = name + ' + formatação • R$ ' + price + ' • limpeza e pasta térmica de brinde';
+  }
+  function selectCard(card){
+    modal.querySelectorAll('.upgrade-card').forEach(function(c){ c.classList.remove('selected'); });
+    card.classList.add('selected');
+    updateCta(card);
+  }
+  modal.querySelectorAll('.upgrade-card').forEach(function(card){
+    card.addEventListener('click', function(){ selectCard(card); });
+  });
+  modal.querySelectorAll('[data-upgrade-tab]').forEach(function(tab){
+    tab.addEventListener('click', function(){
+      var kind = tab.getAttribute('data-upgrade-tab');
+      modal.querySelectorAll('[data-upgrade-tab]').forEach(function(t){
+        var on = t === tab;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      document.getElementById('upgradeGroupSsd').classList.toggle('active', kind === 'ssd');
+      document.getElementById('upgradeGroupRam').classList.toggle('active', kind === 'ram');
+      var group = document.getElementById(kind === 'ssd' ? 'upgradeGroupSsd' : 'upgradeGroupRam');
+      var first = group.querySelector('.upgrade-card.selected') || group.querySelector('.upgrade-card');
+      if(first) selectCard(first);
+    });
+  });
+  function openModal(){
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    if(closeBtn) closeBtn.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+    openBtn.focus();
+  }
+  openBtn.addEventListener('click', openModal);
+  if(closeBtn) closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  var preselected = modal.querySelector('.upgrade-card.selected') || modal.querySelector('.upgrade-card');
+  if(preselected) updateCta(preselected);
+})();
+</script>
 </body>
 </html>
 
