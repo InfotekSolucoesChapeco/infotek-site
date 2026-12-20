@@ -1173,7 +1173,7 @@
       adminUser: "Dyas",
       adminPassword: "021283",
       adminSavePassword: "290895",
-      social: { whatsapp: "5554999043392", facebook: "#", instagram: "https://www.instagram.com/renato_dyas_/" },
+      social: { whatsapp: "5554999043392", facebook: "#", instagram: "https://www.instagram.com/infotek.chapeco/" },
       brands: ["Acer","Dell","Samsung","Lenovo","Avel"],
       cpus: ["Intel Core i3","Intel Core i5","Intel Core i7","Ryzen 3","Ryzen 5"],
       generationsByCpu: {
@@ -1206,7 +1206,7 @@
       merged.adminSavePassword = user.adminSavePassword || merged.adminSavePassword;
       merged.social = { ...merged.social, ...(user.social || {}) };
       if(merged.social.whatsapp === "5549991204177") merged.social.whatsapp = "5554999043392";
-      if(!merged.social.instagram || merged.social.instagram === "#") merged.social.instagram = "https://www.instagram.com/renato_dyas_/";
+      if(!merged.social.instagram || merged.social.instagram === "#") merged.social.instagram = "https://www.instagram.com/infotek.chapeco/";
       merged.brands = Array.isArray(user.brands) && user.brands.length ? user.brands.filter(x => x !== "Macbook") : merged.brands;
       merged.cpus = Array.isArray(user.cpus) && user.cpus.length ? user.cpus : merged.cpus;
       merged.generationsByCpu = { ...merged.generationsByCpu, ...(user.generationsByCpu || {}) };
