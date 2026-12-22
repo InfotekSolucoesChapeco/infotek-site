@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Orçamento Online em Chapecó | Infotek Soluções</title>
+<meta name="description" content="Informe o defeito, veja o preço ou o valor mínimo do conserto em Chapecó e só então chame no WhatsApp. Notebook, computador, TV e airfryer na Infotek Soluções." />
+<link rel="canonical" href="https://infoteksolucoeschapeco.github.io/infotek-site/orcamento.html" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:title" content="Orçamento Online em Chapecó | Infotek Soluções" />
+<meta property="og:description" content="Informe o defeito, veja o preço ou o valor mínimo do conserto em Chapecó e só então chame no WhatsApp. Notebook, computador, TV e airfryer na Infotek Soluções." />
+<meta property="og:url" content="https://infoteksolucoeschapeco.github.io/infotek-site/orcamento.html" />
+<meta property="og:image" content="https://infoteksolucoeschapeco.github.io/infotek-site/logo.png" />
+<link rel="icon" href="logo.png" />
+<style>
+:root{--bg:#030712;--panel:#0b1730;--panel2:#0f2144;--line:rgba(255,255,255,.10);--text:#f6fbff;--muted:#a7bad9;--blue:#1ca7ff;--blue2:#61dcff;--green:#22c55e}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--text);background:radial-gradient(circle at top left,rgba(28,167,255,.14),transparent 30%),linear-gradient(180deg,#030712,#081121);min-height:100vh}
+a{color:inherit;text-decoration:none}.container{width:min(calc(100% - 28px),980px);margin:auto}
+header{position:sticky;top:0;background:rgba(3,7,18,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900}.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid rgba(97,220,255,.5)}
+.brand small{display:block;color:var(--muted);font-weight:600}
+.btn{display:inline-block;border:0;border-radius:14px;padding:14px 18px;font-weight:900;cursor:pointer;text-align:center}
+.btn-primary{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff}
+.btn-wa{background:#16a34a;color:#fff}.btn-ghost{background:var(--panel2);border:1px solid var(--line);color:#fff}
+main{padding:34px 0 90px}.eyebrow{color:var(--blue2);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.08;margin:10px 0 14px}h2{margin:30px 0 10px}
+p,li{color:var(--muted);line-height:1.65}.lead{font-size:1.08rem}
+.card{background:linear-gradient(180deg,rgba(11,23,48,.96),rgba(8,17,31,.96));border:1px solid rgba(97,220,255,.18);border-radius:22px;padding:22px;margin:18px 0;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.price{font-size:1.7rem;font-weight:900;color:#fff}.price small{font-size:.95rem;color:var(--muted);font-weight:700}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.actions .btn{flex:1;min-width:220px}
+ul{padding-left:20px}.note{font-size:.92rem;border-left:3px solid var(--blue);padding-left:12px}
+table{width:100%;border-collapse:collapse}td,th{padding:11px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:#fff}td{color:var(--muted)}td:last-child{text-align:right;color:#fff;font-weight:800;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:24px 0 96px;color:var(--muted)}
+.float-wa{position:fixed;left:14px;right:14px;bottom:14px;z-index:99;background:#16a34a;color:#fff;text-align:center;padding:15px;border-radius:14px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+@media(min-width:760px){.float-wa{left:auto;width:340px}}
+/* orçamento */
+.progress{height:8px;background:rgba(255,255,255,.08);border-radius:99px;overflow:hidden;margin:16px 0}
+.progress i{display:block;height:100%;width:20%;background:linear-gradient(90deg,var(--blue),var(--blue2));transition:.25s}
+.opt{display:block;width:100%;text-align:left;background:var(--panel2);border:1px solid var(--line);color:#fff;border-radius:16px;padding:16px;margin:10px 0;font-weight:800;cursor:pointer;font-size:1rem}
+.opt:hover,.opt.sel{border-color:var(--blue2);box-shadow:0 0 0 2px rgba(97,220,255,.25)}
+.opt small{display:block;color:var(--muted);font-weight:600;margin-top:4px}
+label{display:block;font-weight:800;margin:16px 0 7px}
+input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);background:#071228;color:#fff;font:inherit}
+.row{display:flex;gap:12px;margin-top:20px}.row .btn{flex:1}
+.hidden{display:none!important}.result-price{font-size:2rem;font-weight:900;margin:8px 0}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Infotek Soluções", "url": "https://infoteksolucoeschapeco.github.io/infotek-site/", "telephone": "+55 54 99904-3392", "priceRange": "R$", "areaServed": {"@type": "City", "name": "Chapecó"}, "address": {"@type": "PostalAddress", "addressLocality": "Chapecó", "addressRegion": "SC", "addressCountry": "BR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "18:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "14:00", "closes": "17:00"}], "sameAs": ["https://www.instagram.com/infotek.chapeco/"]}</script>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="index.html"><img src="logo.png" alt="Infotek Soluções Chapecó" /><span>Infotek Soluções<small>Assistência técnica em Chapecó – SC</small></span></a>
+<a class="btn btn-wa" href="https://wa.me/5554999043392?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Infotek%20Solu%C3%A7%C3%B5es%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp (54) 99904-3392</a>
+</div></header>
+<main><div class="container">
+<p class="eyebrow">Autoatendimento · Chapecó – SC</p>
+<h1>Orçamento online: veja o preço antes de chamar</h1>
+<p class="lead">Responda em menos de um minuto: qual é o aparelho, qual é o defeito e você vê o preço ou o valor mínimo. Se gostar, chama no WhatsApp (54) 99904-3392 já com tudo preenchido.</p>
+<div class="card">
+<p id="stepLabel" style="margin:0;font-weight:800;color:#fff">Etapa 1 de 5</p>
+<div class="progress"><i id="bar"></i></div>
+
+<section id="step1"><h2 style="margin-top:6px">Qual é o aparelho?</h2>
+<button type="button" class="opt" data-device data-v="notebook" data-l="Notebook">💻 Notebook</button>
+<button type="button" class="opt" data-device data-v="computador" data-l="Computador">🖥️ Computador</button>
+<button type="button" class="opt" data-device data-v="tv" data-l="TV">📺 TV</button>
+<button type="button" class="opt" data-device data-v="eletro" data-l="Airfryer / eletrodoméstico">🍟 Airfryer / eletrodoméstico</button>
+<button type="button" class="opt" data-device data-v="outro" data-l="Outro aparelho">🔧 Outro aparelho</button>
+</section>
+
+<section id="step2" class="hidden"><h2 style="margin-top:6px">Qual é o defeito?</h2>
+<div id="defectList"></div>
+<div class="row"><button type="button" class="btn btn-ghost" id="back2">← Voltar</button></div></section>
+
+<section id="step3" class="hidden"><h2 style="margin-top:6px" id="planTitle">Qual opção você prefere?</h2>
+<div id="planList"></div>
+<div class="row"><button type="button" class="btn btn-ghost" id="back3">← Voltar</button></div></section>
+
+<section id="step4" class="hidden"><h2 style="margin-top:6px">Só mais três perguntas rápidas</h2>
+<label for="model">Marca e modelo (se souber)</label>
+<input id="model" type="text" placeholder="Ex.: Acer Aspire 5, Samsung TV 50 polegadas" autocomplete="off" />
+<label for="since">Quando o problema começou?</label>
+<select id="since"><option value="">Selecione (opcional)</option><option>Hoje</option><option>Esta semana</option><option>Este mês</option><option>Há mais de um mês</option><option>Não sei</option></select>
+<label for="tried">Já tentou alguma coisa?</label>
+<input id="tried" type="text" placeholder="Ex.: troquei o carregador, reiniciei, nada" autocomplete="off" />
+<div class="row"><button type="button" class="btn btn-ghost" id="back4">← Voltar</button>
+<button type="button" class="btn btn-primary" id="toResult">Ver o preço</button></div></section>
+
+<section id="step5" class="hidden"><h2 style="margin-top:6px">Seu orçamento estimado</h2>
+<ul id="summary"></ul>
+<div class="result-price" id="resultPrice"></div>
+<p class="note" id="resultNote">Aviso honesto: serviço complexo mostra só o valor mínimo — o orçamento final é confirmado depois da avaliação do aparelho, sem compromisso. O diagnóstico na bancada custa R$ 80 e é abatido se você aprovar o reparo. Visita técnica em Chapecó: R$ 60.</p>
+<div class="actions">
+<a class="btn btn-wa" id="waBtn" href="https://wa.me/5554999043392?text=Ol%C3%A1%21%20Fiz%20o%20or%C3%A7amento%20online%20no%20site%20da%20Infotek%20Solu%C3%A7%C3%B5es." target="_blank" rel="noopener">Gostei, chamar no WhatsApp (54) 99904-3392</a>
+<button type="button" class="btn btn-ghost" id="restart">Refazer orçamento</button>
+</div></section>
+</div>
+<p><a href="index.html">← Voltar para a página inicial</a></p>
+</div></main>
+
+<footer><div class="container">
+<p><strong style="color:#fff">Infotek Soluções</strong> — assistência técnica em Chapecó – SC. WhatsApp (54) 99904-3392. Segunda a sábado, das 9h às 18h30; domingo, das 14h às 17h.</p>
+<p><a href="index.html">Página inicial</a> · <a href="orcamento.html">Orçamento online</a> · <a href="https://www.instagram.com/infotek.chapeco/" target="_blank" rel="noopener">Instagram @infotek.chapeco</a></p>
+</div></footer>
+<a class="float-wa" href="https://wa.me/5554999043392?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Infotek%20Solu%C3%A7%C3%B5es%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">💬 Pedir orçamento no WhatsApp</a>
+
+<script>
+var WA = "5554999043392";
+var state = {device:"", deviceLabel:"", defect:"", defectLabel:"", plan:"", planLabel:"", price:"", model:"", since:"", tried:""};
+var DEFECTS = {
+  notebook: [
+    ["formatacao","Lento, travando ou quero formatar","Formatação a partir de R$ 100"],
+    ["esquentando","Esquentando, barulhento ou desligando","Limpeza interna R$ 150"],
+    ["nao-liga","Não liga ou sem vídeo","Placa-mãe / microsolda a partir de R$ 250 — valor final após avaliação"],
+    ["tela","Tela quebrada, trincada ou sem imagem","Troca de tela a partir de R$ 450 — valor final após avaliação do modelo"],
+    ["dobradica","Dobradiça ou carcaça quebrada","Reparo a partir de R$ 180 — valor final após avaliação"],
+    ["dados","Perdi arquivos / não consigo acessar","Recuperação de dados a partir de R$ 200 — valor final após diagnóstico"],
+    ["upgrade","Quero deixar mais rápido (SSD/RAM)","Upgrade a partir de R$ 250, com formatação"],
+    ["outro","Outro defeito","Diagnóstico na bancada R$ 80"]
+  ],
+  computador: [
+    ["formatacao","Lento, travando ou quero formatar","Formatação a partir de R$ 100"],
+    ["esquentando","Esquentando ou desligando","Limpeza interna R$ 150"],
+    ["nao-liga","Não liga ou sem vídeo","Placa-mãe / reparo a partir de R$ 250 — valor final após avaliação"],
+    ["dados","Perdi arquivos / não consigo acessar","Recuperação de dados a partir de R$ 200 — valor final após diagnóstico"],
+    ["upgrade","Quero deixar mais rápido (SSD/RAM)","Upgrade a partir de R$ 250, com formatação"],
+    ["outro","Outro defeito","Diagnóstico na bancada R$ 80"]
+  ],
+  tv: [
+    ["tv-sem-imagem","Tem som, mas sem imagem","Diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação"],
+    ["tv-nao-liga","Não liga","Diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação"],
+    ["tv-linhas","Linhas, manchas ou imagem falhando","Diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação"],
+    ["outro","Outro defeito","Diagnóstico R$ 80"]
+  ],
+  eletro: [
+    ["eletro-nao-liga","Não liga","Conserto a partir de R$ 100 — valor final após avaliação"],
+    ["eletro-nao-esquenta","Liga, mas não esquenta / não funciona direito","Conserto a partir de R$ 100 — valor final após avaliação"],
+    ["outro","Outro defeito","Diagnóstico na bancada R$ 80"]
+  ],
+  outro: [
+    ["outro","Preciso de diagnóstico","Diagnóstico na bancada R$ 80"],
+    ["visita","Quero visita técnica em Chapecó","Visita técnica R$ 60"]
+  ]
+};
+var PLANS = {
+  formatacao: [["sem-backup","Formatação sem backup","R$ 100"],["com-backup","Formatação com backup dos arquivos","R$ 150"],["combo","Combo: formatação + backup + limpeza interna","R$ 220"]],
+  esquentando: [["limpeza","Limpeza interna + pasta térmica","R$ 150"],["combo","Combo: limpeza + formatação + backup","R$ 220"]],
+  upgrade: [["ssd120","SSD 120 GB + formatação","R$ 250"],["ssd240","SSD 240 GB + formatação","R$ 350"],["ssd480","SSD 480 GB + formatação","R$ 540"],["ram4","Memória RAM 4 GB + formatação","R$ 240"],["ram8","Memória RAM 8 GB + formatação","R$ 340"],["ram16","Memória RAM 16 GB + formatação","R$ 590"]]
+};
+var PRICES = {
+  "nao-liga":"a partir de R$ 250 — valor final confirmado após avaliação do aparelho (varia conforme modelo e defeito)","tela":"a partir de R$ 450 — valor final confirmado após avaliação do modelo","dobradica":"a partir de R$ 180 — valor final após avaliação",
+  "dados":"a partir de R$ 200 — valor final após diagnóstico","outro":"diagnóstico na bancada R$ 80, abatido se aprovar o reparo",
+  "visita":"R$ 60","tv-sem-imagem":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
+  "tv-nao-liga":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
+  "tv-linhas":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
+  "eletro-nao-liga":"a partir de R$ 100 — valor final após avaliação","eletro-nao-esquenta":"a partir de R$ 100 — valor final após avaliação"
+};
+function el(id){return document.getElementById(id);}
+function show(step){
+  [1,2,3,4,5].forEach(function(n){ el("step"+n).classList.toggle("hidden", n!==step); });
+  el("bar").style.width = (step*20)+"%";
+  el("stepLabel").textContent = "Etapa "+step+" de 5";
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function pickDevice(btn){
+  state.device = btn.getAttribute("data-v"); state.deviceLabel = btn.getAttribute("data-l");
+  var box = el("defectList"); box.innerHTML = "";
+  DEFECTS[state.device].forEach(function(d){
+    var b = document.createElement("button"); b.type="button"; b.className="opt";
+    b.innerHTML = d[1]+"<small>"+d[2]+"</small>";
+    b.onclick = function(){ pickDefect(d[0], d[1]); };
+    box.appendChild(b);
+  });
+  show(2);
+}
+function pickDefect(v,label){
+  state.defect=v; state.defectLabel=label; state.plan=""; state.planLabel=""; state.price=PRICES[v]||"";
+  if(PLANS[v]){
+    var box=el("planList"); box.innerHTML="";
+    PLANS[v].forEach(function(p){
+      var b=document.createElement("button"); b.type="button"; b.className="opt";
+      b.innerHTML=p[1]+"<small>"+p[2]+(v==="upgrade"?" · limpeza interna e pasta térmica de brinde":"")+"</small>";
+      b.onclick=function(){ state.plan=p[0]; state.planLabel=p[1]; state.price=p[2]; show(4); };
+      box.appendChild(b);
+    });
+    el("planTitle").textContent = v==="upgrade" ? "Qual upgrade você quer?" : "Qual opção você prefere?";
+    show(3);
+  } else { show(4); }
+}
+function finish(){
+  state.model = el("model").value.trim();
+  state.since = el("since").value;
+  state.tried = el("tried").value.trim();
+  var lines = ["Aparelho: "+state.deviceLabel, "Defeito: "+state.defectLabel];
+  if(state.planLabel) lines.push("Opção: "+state.planLabel);
+  if(state.model) lines.push("Marca/modelo: "+state.model);
+  if(state.since) lines.push("Começou: "+state.since);
+  if(state.tried) lines.push("Já tentou: "+state.tried);
+  el("summary").innerHTML = lines.map(function(l){return "<li>"+l.replace(/</g,"&lt;")+"</li>";}).join("");
+  el("resultPrice").textContent = state.price;
+  var complex = ["nao-liga","tela","dobradica","dados","tv-sem-imagem","tv-nao-liga","tv-linhas","eletro-nao-liga","eletro-nao-esquenta"].indexOf(state.defect) !== -1;
+  el("resultNote").textContent = complex
+    ? "Esse é o valor mínimo. O orçamento final é confirmado depois da avaliação do aparelho, sem compromisso — varia conforme modelo e defeito. O diagnóstico na bancada custa R$ 80 e é abatido se você aprovar o reparo. Visita técnica em Chapecó: R$ 60."
+    : "Preço fechado para este serviço. O diagnóstico na bancada custa R$ 80 e é abatido se você aprovar o reparo. Visita técnica em Chapecó: R$ 60.";
+  var msg = "Olá! Fiz o orçamento online no site da Infotek Soluções.\n"+lines.join("\n")+"\n"+(complex ? "Valor mínimo exibido: " : "Preço exibido: ")+state.price+"\nGostaria de agendar o atendimento em Chapecó.";
+  el("waBtn").href = "https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+  show(5);
+}
+function restart(){ state={device:"",deviceLabel:"",defect:"",defectLabel:"",plan:"",planLabel:"",price:"",model:"",since:"",tried:""}; show(1); }
+document.querySelectorAll("[data-device]").forEach(function(b){ b.onclick=function(){pickDevice(b);}; });
+el("back2").onclick=function(){show(1);};
+el("back3").onclick=function(){show(2);};
+el("back4").onclick=function(){ show(PLANS[state.defect]?3:2); };
+el("toResult").onclick=finish;
+el("restart").onclick=restart;
+show(1);
+</script>
+</body></html>
