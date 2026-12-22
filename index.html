@@ -621,6 +621,30 @@
       .hero-actions-compact .btn{font-size:.9rem;padding:14px 8px}
       .trust-line{font-size:.74rem;gap:5px 10px}
     }
+    /* === Hero enxuto: 3 opções na primeira tela === */
+    .hero{padding:10px 0 12px!important}
+    .hero-compact{max-width:760px;margin:auto;padding:16px 16px 14px}
+    .hero-compact .eyebrow{margin-bottom:8px;padding:6px 11px;font-size:.76rem}
+    .hero-compact h2{margin:0 0 6px;font-size:clamp(1.45rem,6vw,2.3rem);line-height:1.08;max-width:24ch}
+    .hero-compact .hero-lead{font-size:.93rem;line-height:1.4}
+    .hero-actions-compact{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
+    .hero-actions-compact .btn{display:flex;align-items:center;justify-content:center;text-align:center;padding:13px 12px;font-size:1.02rem;border-radius:16px;line-height:1.2}
+    .hero-actions-compact .btn small{display:block;font-size:.74rem;font-weight:800;opacity:.88;margin-top:2px}
+    .btn-preco{color:#fff;background:linear-gradient(135deg,#128a43,#22c55e);border:0}
+    .btn-kit{color:#fff;background:linear-gradient(135deg,#123a6b,#1ca7ff);border:1px solid rgba(97,220,255,.45)}
+    .trust-line{margin-top:12px;padding-top:10px;font-size:.76rem;gap:5px 12px}
+    @media(max-width:520px){
+      .nav{padding:8px 0!important}
+      .brand-logo{width:46px!important;height:46px!important}
+      .social-logo{width:36px!important;height:36px!important}
+      .hero{padding:8px 0 10px!important}
+      .hero-compact{padding:14px 13px 12px}
+      .hero-compact h2{font-size:1.42rem}
+      .hero-compact .hero-lead{font-size:.88rem}
+      .hero-actions-compact{gap:9px;margin-top:12px}
+      .hero-actions-compact .btn{padding:12px 10px;font-size:.98rem}
+      .trust-line{font-size:.72rem;justify-content:center;text-align:center}
+    }
 
   </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Infotek Soluções", "url": "https://infoteksolucoeschapeco.github.io/infotek-site/", "telephone": "+55 54 99904-3392", "priceRange": "R$", "areaServed": {"@type": "City", "name": "Chapecó"}, "address": {"@type": "PostalAddress", "addressLocality": "Chapecó", "addressRegion": "SC", "addressCountry": "BR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "18:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "14:00", "closes": "17:00"}], "sameAs": ["https://www.instagram.com/infotek.chapeco/"]}</script>
@@ -660,21 +684,20 @@
     <div class="container">
       <div class="hero-card">
         <div class="hero-compact">
-          <div class="eyebrow">⚡ Orçamento rápido • retirada combinada</div>
+          <div class="eyebrow">⚡ Orçamento rápido • Chapecó – SC</div>
           <h2>Notebook lento ou quebrado? A gente resolve.</h2>
-          <p class="hero-lead">Escolha o serviço, veja o preço e chame no WhatsApp — sem perder tempo.</p>
-
-          <ul class="quick-services" aria-label="Serviços principais">
-            <li>Carcaça e dobradiças</li>
-            <li>Placa-mãe / microsolda</li>
-            <li>Formatação</li>
-            <li>Upgrade SSD e RAM</li>
-          </ul>
+          <p class="hero-lead">Escolha uma opção abaixo — preço na tela, sem perder tempo.</p>
 
           <div class="hero-actions-compact">
             <button type="button" class="btn btn-upgrade" id="openUpgradeBtn" aria-haspopup="dialog">
-              <span>🚀 Fazer upgrade<small>SSD ou memória RAM + formatação inclusa • limpeza e pasta térmica de brinde</small></span>
+              <span>🚀 Fazer upgrade<small>SSD ou RAM + formatação inclusa • limpeza de brinde</small></span>
             </button>
+            <a href="orcamento.html" class="btn btn-preco">
+              <span>⚡ Ver preço do meu conserto<small>Escolha o defeito e veja o preço na hora</small></span>
+            </a>
+            <a href="https://go.hotmart.com/A109124272K" target="_blank" rel="noopener" class="btn btn-kit">
+              <span>🔧 Kit curso de manutenção — R$ 19,90<small>4 PDFs ilustrados • 182 páginas • do básico à placa-mãe</small></span>
+            </a>
           </div>
 
           <div class="trust-line" aria-label="Selos de confiança">
@@ -753,23 +776,7 @@
     </div>
   </div>
 
-  <section class="panel" id="orcamento">
-        <div class="section-head">
-          <div>
-            <h3>Veja o preço do conserto antes de chamar</h3>
-            <p>Escolha o aparelho e o defeito, veja o preço ou o valor mínimo na hora — e só chame no WhatsApp se gostar. Sem cadastro e sem compromisso: o valor final dos reparos é confirmado após a avaliação.</p>
-          </div>
-        </div>
-        <div class="actions">
-          <a href="orcamento.html" class="btn btn-primary" style="font-size:1.05rem;padding:16px 22px;text-align:center">⚡ Ver preço do meu conserto</a>
-        </div>
-      </section>
-    </div>
-  </main>
-
-  
-
-  <section class="section" id="servicos-chapeco">
+  <section class="section" id="orcamento">
     <div class="container">
       <h2 class="section-title">Serviços em Chapecó, com preço na tela</h2>
       <p class="section-subtitle">Escolha o defeito, veja o preço ou o valor mínimo e só então chame no WhatsApp. Diagnóstico na bancada R$ 80, abatido no reparo. Visita técnica em Chapecó R$ 60.</p>
