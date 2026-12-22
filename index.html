@@ -1164,8 +1164,8 @@
       merged.adminSavePassword = user.adminSavePassword || merged.adminSavePassword;
       merged.social = { ...merged.social, ...(user.social || {}) };
       if(merged.social.whatsapp === "5549991204177") merged.social.whatsapp = "5554999043392";
-      if(!merged.social.instagram || merged.social.instagram === "#") merged.social.instagram = "https://www.instagram.com/infotek.chapeco/";
-      if(!merged.social.facebook || merged.social.facebook === "#") merged.social.facebook = "https://www.facebook.com/profile.php?id=61597412626441";
+      merged.social.instagram = "https://www.instagram.com/infotek.chapeco/";
+      merged.social.facebook = "https://www.facebook.com/profile.php?id=61597412626441";
       merged.brands = Array.isArray(user.brands) && user.brands.length ? user.brands.filter(x => x !== "Macbook") : merged.brands;
       merged.cpus = Array.isArray(user.cpus) && user.cpus.length ? user.cpus : merged.cpus;
       merged.generationsByCpu = { ...merged.generationsByCpu, ...(user.generationsByCpu || {}) };
