@@ -753,113 +753,15 @@
     </div>
   </div>
 
-  <section class="panel">
+  <section class="panel" id="orcamento">
         <div class="section-head">
           <div>
-            <h3>Auto orçamento</h3>
-            <p>Preencha as três etapas abaixo. O botão seguinte só libera quando a etapa atual estiver completa.</p>
+            <h3>Veja o preço do conserto antes de chamar</h3>
+            <p>Escolha o aparelho e o defeito, veja o preço ou o valor mínimo na hora — e só chame no WhatsApp se gostar. Sem cadastro e sem compromisso: o valor final dos reparos é confirmado após a avaliação.</p>
           </div>
         </div>
-
-        <div class="steps-bar">
-          <div class="step-pill active" id="stepIndicator1">Etapa 1 · Cliente</div>
-          <div class="step-pill" id="stepIndicator2">Etapa 2 · Equipamento</div>
-          <div class="step-pill" id="stepIndicator3">Etapa 3 · Serviços</div>
-        </div>
-
-        <div class="step-card active" id="step1">
-          <div class="grid-2">
-            <div class="field">
-              <label for="clientName">Nome do cliente</label>
-              <input id="clientName" type="text" placeholder="Digite seu nome">
-            </div>
-            <div class="field">
-              <label for="clientWhatsapp">Número de WhatsApp</label>
-              <input id="clientWhatsapp" type="text" placeholder="Ex.: 49999999999">
-            </div>
-            <div class="field">
-              <label for="clientAddress">Endereço</label>
-              <input id="clientAddress" type="text" placeholder="Rua, número e complemento">
-            </div>
-            <div class="field">
-              <label for="clientDistrict">Bairro</label>
-              <input id="clientDistrict" type="text" placeholder="Digite o bairro">
-            </div>
-            <div class="field">
-              <label for="pickupTime">Horário para retirada</label>
-              <input id="pickupTime" type="text" placeholder="Ex.: 14:00 às 16:00">
-            </div>
-          </div>
-
-          <div class="reassurance">
-            Atendimento organizado, retirada combinada e análise do orçamento pelo técnico responsável. Sem compromisso inicial antes da avaliação.
-          </div>
-
-          <div class="actions">
-            <button class="btn btn-primary" id="toStep2" type="button" disabled>Seguinte</button>
-          </div>
-        </div>
-
-        <div class="step-card" id="step2">
-          <div class="grid-3">
-            <div class="field">
-              <label for="deviceType">Tipo de equipamento</label>
-              <select id="deviceType">
-                <option value="notebook">Notebook</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="brandSelect">Marca</label>
-              <select id="brandSelect" required></select>
-            </div>
-            <div class="field">
-              <label for="cpuSelect">Processador</label>
-              <select id="cpuSelect" required></select>
-            </div>
-          </div>
-
-          <div class="grid-2" style="margin-top:14px;">
-            <div class="field">
-              <label for="generationSelect">Geração / linhagem</label>
-              <select id="generationSelect" required></select>
-            </div>
-          </div>
-
-          <div class="reassurance">
-            O valor do reparo de carcaça é calculado automaticamente pela tabela do processador e da geração escolhida, garantindo mais precisão no orçamento.
-          </div>
-
-          <div class="actions">
-            <button class="btn btn-secondary" id="backTo1" type="button">Voltar</button>
-            <button class="btn btn-primary" id="toStep3" type="button" disabled>Seguinte</button>
-          </div>
-        </div>
-
-        <div class="step-card" id="step3">
-          <div class="services-grid" id="servicesGrid"></div>
-
-          <div class="summary" id="summaryBox">
-            <h4>Resumo do orçamento</h4>
-            <div class="summary-list" id="summaryList">
-              <div class="muted">Nenhum serviço selecionado.</div>
-            </div>
-            <div class="summary-total">
-              <span>Total</span>
-              <span id="summaryTotal">R$ 0,00</span>
-            </div>
-          </div>
-
-          <div class="reassurance">
-            Após o envio, o técnico responsável recebe seu orçamento com seus dados, serviços escolhidos e valor total. O retorno é feito pelo WhatsApp informado.
-          </div>
-
-          <div class="actions">
-            <button class="btn btn-secondary" id="backTo2" type="button">Voltar</button>
-            <button class="btn btn-gold" id="generateBtn" type="button">Gerar orçamento</button>
-            <button class="btn btn-primary" id="sendBtn" type="button">Enviar orçamento e solicitar atendimento</button>
-          </div>
-
-          <div id="budgetNotice" class="notice hidden"></div>
+        <div class="actions">
+          <a href="orcamento.html" class="btn btn-primary" style="font-size:1.05rem;padding:16px 22px;text-align:center">⚡ Ver preço do meu conserto</a>
         </div>
       </section>
     </div>
@@ -933,24 +835,24 @@
       <div class="how-grid">
         <div class="how-card">
           <div class="how-icon">1</div>
-          <h3>Preencha seus dados</h3>
-          <p>Informe nome, WhatsApp, endereço, bairro e o melhor horário para retirada do notebook.</p>
+          <h3>Escolha o aparelho e o defeito</h3>
+          <p>No orçamento online, responda poucas perguntas rápidas sobre o problema.</p>
         </div>
         <div class="how-card">
           <div class="how-icon">2</div>
-          <h3>Escolha o equipamento</h3>
-          <p>Selecione marca, processador e geração para liberar a etapa final do orçamento.</p>
+          <h3>Veja o preço na tela</h3>
+          <p>Preço fechado nos serviços simples e valor mínimo nos reparos, confirmado após a avaliação.</p>
         </div>
         <div class="how-card">
           <div class="how-icon">3</div>
-          <h3>Veja o valor e envie</h3>
-          <p>Escolha um ou vários serviços, gere o orçamento e envie para análise técnica pelo WhatsApp.</p>
+          <h3>Gostou? Chame no WhatsApp</h3>
+          <p>Um toque abre o WhatsApp com aparelho, defeito e preço já preenchidos.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <main class="section" id="orcamento">
+  <main class="section">
     <div class="container">
       <section class="section">
     <div class="container">
@@ -1261,7 +1163,6 @@
     function saveConfig(){ localStorage.setItem("techcore_config", JSON.stringify(config)); }
 
     let config = getConfig();
-    let selectedServiceIds = [];
     let adminAuthenticated = false;
     const el = (id) => document.getElementById(id);
 
@@ -1270,13 +1171,6 @@
       return String(str ?? "")
         .replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;")
         .replaceAll('"',"&quot;").replaceAll("'","&#39;");
-    }
-
-    function setStep(step){
-      [1,2,3].forEach(n=>{
-        el("step"+n).classList.toggle("active", n===step);
-        el("stepIndicator"+n).classList.toggle("active", n===step);
-      });
     }
 
     function whatsappInfoMessage(){
@@ -1310,190 +1204,6 @@
 
       if(el("ctaWhatsBtn")) el("ctaWhatsBtn").href = whatsappUrl;
       if(el("mobileWhatsBtn")) el("mobileWhatsBtn").href = whatsappUrl;
-    }
-
-    function populateMainSelectors(){
-      el("brandSelect").innerHTML = `<option value="" selected disabled>Selecione a marca</option>` + config.brands.map(b => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join("");
-      el("cpuSelect").innerHTML = `<option value="" selected disabled>Selecione o processador</option>` + config.cpus.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
-      el("generationSelect").innerHTML = `<option value="" selected disabled>Selecione a geração / linhagem</option>`;
-      validateStep2();
-    }
-
-    function updateGenerationSelect(){
-      const cpu = el("cpuSelect").value;
-      const list = config.generationsByCpu[cpu] || [];
-      el("generationSelect").innerHTML = `<option value="" selected disabled>Selecione a geração / linhagem</option>` + list.map(g => `<option value="${escapeHtml(g)}">${escapeHtml(g)}</option>`).join("");
-      selectedServiceIds = [];
-      renderServicesGrid();
-      updateSummary();
-      validateStep2();
-    }
-
-    function getCarcacaPrice(){
-      const cpu = el("cpuSelect").value;
-      const generation = el("generationSelect").value;
-      const genMatch = generation.match(/(\d+)/);
-      const gen = genMatch ? Number(genMatch[1]) : null;
-
-      if(cpu === "Intel Core i3"){
-        if([1,2,3,4,5].includes(gen)) return 380;
-        if([6,7,8].includes(gen)) return 420;
-        if([9,10,11,12].includes(gen)) return 480;
-      }
-      if(cpu === "Intel Core i5"){
-        if([1,2,3,4,5].includes(gen)) return 420;
-        if([6,7,8].includes(gen)) return 480;
-        if([9,10,11,12].includes(gen)) return 520;
-      }
-      if(cpu === "Intel Core i7"){
-        if([1,2,3,4,5,6].includes(gen)) return 480;
-        if([7,8,9].includes(gen)) return 520;
-        if([10,11,12].includes(gen)) return 690;
-      }
-      if(cpu === "Ryzen 3") return 520;
-      if(cpu === "Ryzen 5") return 620;
-
-      const service = config.services.find(s => s.name === "Reparo de carcaça");
-      return Number(service?.basePrice || 0);
-    }
-
-    function currentComboKey(){
-      return [el("brandSelect").value, el("cpuSelect").value, el("generationSelect").value].join("||");
-    }
-
-    function getServicePrice(serviceId){
-      const service = config.services.find(s => s.id === serviceId);
-      if(!service) return 0;
-
-      if(service.name === "Reparo de carcaça") return getCarcacaPrice();
-
-      const comboKey = currentComboKey();
-      const specific = config.specificPrices?.[comboKey]?.[serviceId];
-      if(specific !== undefined && specific !== null && specific !== "") return Number(specific || 0);
-
-      return Number(service.basePrice || 0);
-    }
-
-    function isPopularService(name){
-      return [
-        "Formatação sem backup",
-        "Formatação com backup",
-        "Reparo de carcaça",
-        "Limpeza preventiva"
-      ].includes(name);
-    }
-
-    function renderServicesGrid(){
-      const grid = el("servicesGrid");
-      grid.innerHTML = "";
-      config.services.forEach(service=>{
-        const price = getServicePrice(service.id);
-        const selected = selectedServiceIds.includes(service.id);
-        const card = document.createElement("button");
-        card.type = "button";
-        card.className = "service-card" + (selected ? " selected" : "");
-        card.innerHTML = `
-          ${isPopularService(service.name) ? '<span class="tag-popular">Mais procurado</span>' : ''}
-          <strong>${escapeHtml(service.name)}</strong>
-          <span>Selecione este serviço para incluir no orçamento.</span>
-          <b>${money(price)}</b>
-        `;
-        card.addEventListener("click", ()=>toggleService(service.id));
-        grid.appendChild(card);
-      });
-    }
-
-    function toggleService(serviceId){
-      if(selectedServiceIds.includes(serviceId)) selectedServiceIds = selectedServiceIds.filter(id => id !== serviceId);
-      else selectedServiceIds.push(serviceId);
-      renderServicesGrid();
-      updateSummary();
-    }
-
-    function updateSummary(){
-      const listBox = el("summaryList");
-      if(selectedServiceIds.length === 0){
-        listBox.innerHTML = `<div class="muted">Nenhum serviço selecionado.</div>`;
-        el("summaryTotal").textContent = money(0);
-        return;
-      }
-      let total = 0;
-      listBox.innerHTML = selectedServiceIds.map(id=>{
-        const svc = config.services.find(s => s.id === id);
-        const price = getServicePrice(id);
-        total += price;
-        return `<div class="summary-row"><span>${escapeHtml(svc?.name || "")}</span><strong>${money(price)}</strong></div>`;
-      }).join("");
-      el("summaryTotal").textContent = money(total);
-    }
-
-    function validateStep1(){
-      const ok = [
-        el("clientName").value.trim(),
-        el("clientWhatsapp").value.trim(),
-        el("clientAddress").value.trim(),
-        el("clientDistrict").value.trim(),
-        el("pickupTime").value.trim()
-      ].every(Boolean);
-      el("toStep2").disabled = !ok;
-    }
-
-    function validateStep2(){
-      const ok = Boolean(el("brandSelect").value) && Boolean(el("cpuSelect").value) && Boolean(el("generationSelect").value);
-      el("toStep3").disabled = !ok;
-    }
-
-    function showBudgetNotice(text, isError){
-      const box = el("budgetNotice");
-      box.textContent = text;
-      box.classList.remove("hidden","error","success");
-      box.classList.add(isError ? "error" : "success");
-    }
-
-    function generateBudget(){
-      if(selectedServiceIds.length === 0){
-        showBudgetNotice("Selecione pelo menos um serviço para gerar o orçamento.", true);
-        return;
-      }
-      showBudgetNotice("Orçamento gerado com sucesso.", false);
-      registerSimulation();
-      updateSummary();
-    }
-
-    function buildWhatsappMessage(){
-      const selectedNames = selectedServiceIds.map(id => {
-        const svc = config.services.find(s => s.id === id);
-        return `${svc?.name || ""} - ${money(getServicePrice(id))}`;
-      });
-
-      return [
-        "Olá vim pelo site gostaria de fazer os serviços do meu orçamento feito no site",
-        "",
-        `Nome do cliente: ${el("clientName").value.trim()}`,
-        `Número de contato: ${el("clientWhatsapp").value.trim()}`,
-        `Endereço: ${el("clientAddress").value.trim()}`,
-        `Bairro: ${el("clientDistrict").value.trim()}`,
-        `Horário de retirada: ${el("pickupTime").value.trim()}`,
-        `Marca do notebook: ${el("brandSelect").value}`,
-        `Processador: ${el("cpuSelect").value}`,
-        `Geração / linhagem: ${el("generationSelect").value}`,
-        "",
-        "Serviços selecionados:",
-        ...selectedNames.map(item => `- ${item}`),
-        "",
-        `Valor total dos serviços: ${el("summaryTotal").textContent}`
-      ].join("\n");
-    }
-
-    function sendBudget(){
-      if(selectedServiceIds.length === 0){
-        showBudgetNotice("Selecione ao menos um serviço antes de enviar o orçamento.", true);
-        return;
-      }
-      const target = config.social.whatsapp || "5554999043392";
-      registerWhatsappOrder();
-      renderDashboard();
-      window.open("https://wa.me/" + target + "?text=" + encodeURIComponent(buildWhatsappMessage()), "_blank");
     }
 
     function showLoginNotice(text, isError){
@@ -1588,7 +1298,6 @@
         btn.addEventListener("click", ()=>{
           const id = btn.getAttribute("data-delete-service");
           config.services = config.services.filter(s => s.id !== id);
-          selectedServiceIds = selectedServiceIds.filter(x => x !== id);
           Object.keys(config.specificPrices || {}).forEach(key=>{
             if(config.specificPrices[key] && id in config.specificPrices[key]) delete config.specificPrices[key][id];
           });
@@ -1728,34 +1437,6 @@
       setStore("techcore_visits", visits.slice(0, 500));
     }
 
-    function registerSimulation(){
-      const sims = getStore("techcore_simulations");
-      sims.unshift({
-        created_at: new Date().toLocaleString("pt-BR"),
-        name: el("clientName").value.trim(),
-        phone: el("clientWhatsapp").value.trim(),
-        total: el("summaryTotal").textContent
-      });
-      setStore("techcore_simulations", sims.slice(0, 500));
-    }
-
-    function registerWhatsappOrder(){
-      const orders = getStore("techcore_orders");
-      const services = selectedServiceIds.map(id => {
-        const svc = config.services.find(s => s.id === id);
-        return svc?.name || "";
-      }).filter(Boolean);
-      orders.unshift({
-        created_at: new Date().toLocaleString("pt-BR"),
-        name: el("clientName").value.trim(),
-        phone: el("clientWhatsapp").value.trim(),
-        equipment: [el("brandSelect").value, el("cpuSelect").value, el("generationSelect").value].filter(Boolean).join(" / "),
-        services,
-        total_value: el("summaryTotal").textContent
-      });
-      setStore("techcore_orders", orders.slice(0, 500));
-    }
-
     function renderDashboard(){
       const visits = getStore("techcore_visits");
       const sims = getStore("techcore_simulations");
@@ -1840,31 +1521,7 @@
       config = getConfig();
       updateTopLinks();
       bindSocialIconLinks();
-      populateMainSelectors();
-      renderServicesGrid();
-      updateSummary();
     }
-
-    ["clientName","clientWhatsapp","clientAddress","clientDistrict","pickupTime"].forEach(id=>{
-      el(id).addEventListener("input", validateStep1);
-    });
-
-    el("toStep2").addEventListener("click", ()=>setStep(2));
-    el("backTo1").addEventListener("click", ()=>setStep(1));
-    el("toStep3").addEventListener("click", ()=>setStep(3));
-    el("backTo2").addEventListener("click", ()=>setStep(2));
-
-    el("brandSelect").addEventListener("change", validateStep2);
-    el("cpuSelect").addEventListener("change", updateGenerationSelect);
-    el("generationSelect").addEventListener("change", ()=>{
-      selectedServiceIds = [];
-      renderServicesGrid();
-      updateSummary();
-      validateStep2();
-    });
-
-    el("generateBtn").addEventListener("click", generateBudget);
-    el("sendBtn").addEventListener("click", sendBudget);
 
     el("openConfigBtn").addEventListener("click", openConfig);
     el("closeConfigBtn").addEventListener("click", closeConfig);
@@ -1903,8 +1560,6 @@
     registerVisit();
     refreshAll();
     renderDashboard();
-    validateStep1();
-    validateStep2();
   </script>
 <style>body{padding-bottom:84px}</style>
 <a href="https://wa.me/5554999043392?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Infotek%20Solu%C3%A7%C3%B5es%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp" style="position:fixed;left:14px;right:14px;bottom:14px;z-index:999;background:#16a34a;color:#fff;text-align:center;padding:15px;border-radius:14px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.45)">💬 Pedir orçamento no WhatsApp</a>
