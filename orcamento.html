@@ -208,7 +208,7 @@ function finish(){
   if(state.tried) lines.push("Já tentou: "+state.tried);
   el("summary").innerHTML = lines.map(function(l){return "<li>"+l.replace(/</g,"&lt;")+"</li>";}).join("");
   el("resultPrice").textContent = state.price;
-  var complex = ["nao-liga","tela","dobradica","dados","tv-sem-imagem","tv-nao-liga","tv-linhas","eletro-nao-liga","eletro-nao-esquenta"].indexOf(state.defect) !== -1;
+  var complex = ["nao-liga","tela","dados","tv-sem-imagem","tv-nao-liga","tv-linhas","eletro-nao-liga","eletro-nao-esquenta"].indexOf(state.defect) !== -1;
   el("resultNote").textContent = complex
     ? "Esse é o valor mínimo. O orçamento final é confirmado depois da avaliação do aparelho, sem compromisso — varia conforme modelo e defeito. O diagnóstico na bancada custa R$ 80 e é abatido se você aprovar o reparo. Visita técnica em Chapecó: R$ 60."
     : "Preço fechado para este serviço. O diagnóstico na bancada custa R$ 80 e é abatido se você aprovar o reparo. Visita técnica em Chapecó: R$ 60.";
