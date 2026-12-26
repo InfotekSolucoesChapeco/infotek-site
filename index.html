@@ -936,180 +936,6 @@
     </div>
   </section>
 
-  <div class="config-modal" id="configModal">
-    <div class="modal-card">
-      <div class="modal-head">
-        <h3>Configurações administrativas</h3>
-        <button class="close-x" id="closeConfigBtn" type="button">×</button>
-      </div>
-
-      
-<div id="loginArea" class="login-box">
-        <h4>Acesso restrito</h4>
-        <p>Digite usuário e senha para entrar na área de configurações.</p>
-        <div class="field">
-          <label for="adminUser">Usuário</label>
-          <input id="adminUser" type="text" placeholder="Digite o usuário">
-        </div>
-        <div class="field">
-          <label for="adminPassword">Senha</label>
-          <input id="adminPassword" type="password" placeholder="Digite a senha">
-        </div>
-        <div class="actions">
-          <button class="btn btn-primary" id="adminLoginBtn" type="button">Entrar</button>
-        </div>
-        <div id="loginNotice" class="notice hidden"></div>
-      </div>
-
-      <div id="adminPanel" class="hidden">
-        <div class="config-tabs">
-          <button class="config-tab active" type="button" data-tab="tabDashboard">Dashboard</button>
-          <button class="config-tab" type="button" data-tab="tabOrders">Orçamentos enviados</button>
-          <button class="config-tab" type="button" data-tab="tabServices">Serviços</button>
-          <button class="config-tab" type="button" data-tab="tabPrices">Preços por marca e geração</button>
-          <button class="config-tab" type="button" data-tab="tabLinks">Links e contato</button>
-          <button class="config-tab" type="button" data-tab="tabAccess">Acesso</button>
-        </div>
-
-        <div class="tab-panel active" id="tabDashboard">
-          <div class="grid-3">
-            <div class="feature-card"><div class="feature-icon">👁</div><h3>Visitas</h3><p id="dashVisits">0</p></div>
-            <div class="feature-card"><div class="feature-icon">🧮</div><h3>Simulações</h3><p id="dashSimulations">0</p></div>
-            <div class="feature-card"><div class="feature-icon">📲</div><h3>Enviados ao WhatsApp</h3><p id="dashSent">0</p></div>
-          </div>
-          <div class="summary" style="margin-top:14px;">
-            <h4>Valor total enviado</h4>
-            <div class="summary-total"><span>Total</span><span id="dashTotalValue">R$ 0,00</span></div>
-          </div>
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>Data</th><th>Tipo</th><th>Detalhes</th></tr></thead>
-              <tbody id="accessLogBody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="tab-panel" id="tabOrders">
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr><th>Data</th><th>Cliente</th><th>Contato</th><th>Equipamento</th><th>Serviços</th><th>Total</th></tr>
-              </thead>
-              <tbody id="ordersTableBody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="tab-panel active" id="tabServices">
-          <div class="grid-2">
-            <div class="field">
-              <label for="newServiceName">Novo serviço</label>
-              <input id="newServiceName" type="text" placeholder="Nome do serviço">
-            </div>
-            <div class="field">
-              <label for="newServiceBasePrice">Valor base do serviço</label>
-              <input id="newServiceBasePrice" type="number" min="0" step="0.01" placeholder="0,00">
-            </div>
-          </div>
-          <div class="actions">
-            <button class="btn btn-primary" id="addServiceBtn" type="button">Adicionar serviço</button>
-          </div>
-
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Serviço</th>
-                  <th>Valor base</th>
-                  <th>Ações</th>
-                </tr>
-              </thead>
-              <tbody id="servicesTableBody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="tab-panel" id="tabPrices">
-          <p class="muted">Defina os valores específicos para cada combinação de marca, processador e geração. Quando houver preço específico, ele será usado no orçamento. Caso não exista, o sistema usa o valor base do serviço.</p>
-
-          <div class="grid-3">
-            <div class="field">
-              <label for="priceBrand">Marca</label>
-              <select id="priceBrand"></select>
-            </div>
-            <div class="field">
-              <label for="priceCpu">Processador</label>
-              <select id="priceCpu"></select>
-            </div>
-            <div class="field">
-              <label for="priceGeneration">Geração / linhagem</label>
-              <select id="priceGeneration"></select>
-            </div>
-          </div>
-
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Serviço</th>
-                  <th>Preço específico</th>
-                </tr>
-              </thead>
-              <tbody id="specificPricesBody"></tbody>
-            </table>
-          </div>
-
-          <div class="actions">
-            <button class="btn btn-primary" id="saveSpecificPricesBtn" type="button">Salvar preços específicos</button>
-          </div>
-        </div>
-
-        <div class="tab-panel" id="tabLinks">
-          <div class="grid-2">
-            <div class="field">
-              <label for="cfgWhatsappNumber">WhatsApp que receberá os orçamentos</label>
-              <input id="cfgWhatsappNumber" type="text" placeholder="Ex.: 5554999043392">
-            </div>
-            <div class="field">
-              <label for="cfgFacebookLink">Link do Facebook</label>
-              <input id="cfgFacebookLink" type="text" placeholder="https://facebook.com/...">
-            </div>
-            <div class="field">
-              <label for="cfgInstagramLink">Link do Instagram</label>
-              <input id="cfgInstagramLink" type="text" placeholder="https://instagram.com/...">
-            </div>
-          </div>
-
-          <div class="actions">
-            <button class="btn btn-primary" id="saveLinksBtn" type="button">Salvar links e contato</button>
-          </div>
-        </div>
-
-        
-<div class="tab-panel" id="tabAccess">
-          <div class="grid-2">
-            <div class="field">
-              <label for="newAdminUser">Novo usuário do administrador</label>
-              <input id="newAdminUser" type="text" placeholder="Novo usuário">
-            </div>
-            <div class="field">
-              <label for="newAdminPassword">Nova senha de login</label>
-              <input id="newAdminPassword" type="password" placeholder="Nova senha de login">
-            </div>
-            <div class="field">
-              <label for="newAdminSavePassword">Nova senha de salvamento</label>
-              <input id="newAdminSavePassword" type="password" placeholder="Nova senha para salvar alterações">
-            </div>
-          </div>
-          <div class="actions">
-            <button class="btn btn-primary" id="savePasswordBtn" type="button">Salvar credenciais</button>
-          </div>
-        </div>
-
-        <div id="adminNotice" class="notice hidden"></div> class="notice hidden"></div>
-      </div>
-    </div>
-  </div>
 
   <div class="floating-mobile">
     <a href="#orcamento" class="btn btn-gold">Solicitar orçamento</a>
@@ -1120,7 +946,7 @@
 <div class="footer">
   <div class="footer-inner">
     <div class="footer-brand">Infotek Soluções Assistência Técnica</div>       <a href="https://infotek-painel.infoteksolucoes01-gmail-com-s-account.workers.dev/" rel="nofollow noopener" style="color:#8ea3d0;font-size:13px;text-decoration:none">Área do técnico</a>
-    <button class="pill pill-config footer-config-btn" id="openConfigBtn" type="button">⚙ Configurações</button>
+    <a class="pill pill-config footer-config-btn" href="https://infotek-painel.infoteksolucoes01-gmail-com-s-account.workers.dev/" rel="noopener" style="text-decoration:none">🔧 Área do técnico</a>
   </div>
 </div>
 
@@ -1128,9 +954,6 @@
     function uid(){ return "id_" + Math.random().toString(36).slice(2,10) + Date.now().toString(36); }
 
     const defaultConfig = {
-      adminUser: "Dyas",
-      adminPassword: "",
-      adminSavePassword: "",
       social: { whatsapp: "5554999043392", facebook: "https://www.facebook.com/profile.php?id=61597412626441", instagram: "https://www.instagram.com/infotek.chapeco/" },
       brands: ["Acer","Dell","Samsung","Lenovo","Avel"],
       cpus: ["Intel Core i3","Intel Core i5","Intel Core i7","Ryzen 3","Ryzen 5"],
@@ -1159,9 +982,9 @@
     function normalizeConfig(config){
       const merged = deepClone(defaultConfig);
       const user = config || {};
-      merged.adminUser = user.adminUser || merged.adminUser;
-      merged.adminPassword = user.adminPassword || merged.adminPassword;
-      merged.adminSavePassword = user.adminSavePassword || merged.adminSavePassword;
+      
+      
+      
       merged.social = { ...merged.social, ...(user.social || {}) };
       if(merged.social.whatsapp === "5549991204177") merged.social.whatsapp = "5554999043392";
       merged.social.instagram = "https://www.instagram.com/infotek.chapeco/";
@@ -1235,203 +1058,6 @@
       if(el("mobileWhatsBtn")) el("mobileWhatsBtn").href = whatsappUrl;
     }
 
-    function showLoginNotice(text, isError){
-      const box = el("loginNotice");
-      box.textContent = text;
-      box.classList.remove("hidden","error","success");
-      box.classList.add(isError ? "error" : "success");
-    }
-
-    function showAdminNotice(text, isError){
-      const box = el("adminNotice");
-      box.textContent = text;
-      box.classList.remove("hidden","error","success");
-      box.classList.add(isError ? "error" : "success");
-    }
-
-    function openConfig(){
-      el("configModal").classList.add("open");
-      el("adminUser").value = "";
-      el("adminPassword").value = "";
-      if(adminAuthenticated){
-        el("loginArea").classList.add("hidden");
-        el("adminPanel").classList.remove("hidden");
-      }else{
-        el("loginArea").classList.remove("hidden");
-        el("adminPanel").classList.add("hidden");
-      }
-      el("loginNotice").classList.add("hidden");
-      el("adminNotice").classList.add("hidden");
-      fillAdminFields();
-      renderDashboard();
-    }
-
-    function closeConfig(){ el("configModal").classList.remove("open"); }
-
-    function adminLogin(){
-      const typedUser = el("adminUser").value.trim();
-      const typedPass = el("adminPassword").value;
-      if(typedUser === config.adminUser && typedPass === config.adminPassword){
-        adminAuthenticated = true;
-        el("loginArea").classList.add("hidden");
-        el("adminPanel").classList.remove("hidden");
-        fillAdminFields();
-        renderDashboard();
-        logAdminAccess("login", "Administrador acessou a área de configurações");
-        showAdminNotice("Acesso liberado.", false);
-      } else {
-        showLoginNotice("Usuário ou senha inválidos.", true);
-      }
-    }
-
-    function fillAdminFields(){
-      renderServicesTable();
-      fillSpecificSelectors();
-      renderSpecificPricesEditor();
-      el("cfgWhatsappNumber").value = config.social.whatsapp || "";
-      el("cfgFacebookLink").value = config.social.facebook || "";
-      el("cfgInstagramLink").value = config.social.instagram || "";
-      if(el("newAdminUser")) el("newAdminUser").value = config.adminUser || "";
-      el("newAdminPassword").value = "";
-      if(el("newAdminSavePassword")) el("newAdminSavePassword").value = "";
-    }
-
-    function renderServicesTable(){
-      const tbody = el("servicesTableBody");
-      tbody.innerHTML = "";
-      config.services.forEach(service=>{
-        const tr = document.createElement("tr");
-        tr.innerHTML = `
-          <td><input data-service-name="${service.id}" value="${escapeHtml(service.name)}"></td>
-          <td><input type="number" min="0" step="0.01" data-service-price="${service.id}" value="${Number(service.basePrice || 0)}"></td>
-          <td>
-            <button class="small-btn" type="button" data-save-service="${service.id}">Salvar</button>
-            <button class="small-btn danger-btn" type="button" data-delete-service="${service.id}">Excluir</button>
-          </td>`;
-        tbody.appendChild(tr);
-      });
-
-      tbody.querySelectorAll("[data-save-service]").forEach(btn=>{
-        btn.addEventListener("click", ()=>{
-          const id = btn.getAttribute("data-save-service");
-          const svc = config.services.find(s => s.id === id);
-          if(!svc) return;
-          svc.name = tbody.querySelector(`[data-service-name="${id}"]`).value.trim();
-          svc.basePrice = Number(tbody.querySelector(`[data-service-price="${id}"]`).value || 0);
-          if(!requireAdminSavePassword()) return;
-          saveConfig(); refreshAll(); showAdminNotice("Serviço atualizado com sucesso.", false);
-        });
-      });
-
-      tbody.querySelectorAll("[data-delete-service]").forEach(btn=>{
-        btn.addEventListener("click", ()=>{
-          const id = btn.getAttribute("data-delete-service");
-          config.services = config.services.filter(s => s.id !== id);
-          Object.keys(config.specificPrices || {}).forEach(key=>{
-            if(config.specificPrices[key] && id in config.specificPrices[key]) delete config.specificPrices[key][id];
-          });
-          if(!requireAdminSavePassword()) return;
-      saveConfig(); refreshAll(); fillAdminFields(); showAdminNotice("Serviço excluído com sucesso.", false);
-        });
-      });
-    }
-
-    function addService(){
-      const name = el("newServiceName").value.trim();
-      const basePrice = Number(el("newServiceBasePrice").value || 0);
-      if(!name){
-        showAdminNotice("Digite o nome do serviço.", true);
-        return;
-      }
-      config.services.push({ id: uid(), name, basePrice });
-      el("newServiceName").value = "";
-      el("newServiceBasePrice").value = "";
-      if(!requireAdminSavePassword()) return;
-      saveConfig(); refreshAll(); fillAdminFields(); showAdminNotice("Serviço adicionado com sucesso.", false);
-    }
-
-    function fillSpecificSelectors(){
-      el("priceBrand").innerHTML = config.brands.map(b => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join("");
-      el("priceCpu").innerHTML = config.cpus.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
-      updateSpecificGenerationSelect();
-    }
-
-    function updateSpecificGenerationSelect(){
-      const cpu = el("priceCpu").value;
-      const generations = config.generationsByCpu[cpu] || [];
-      el("priceGeneration").innerHTML = generations.map(g => `<option value="${escapeHtml(g)}">${escapeHtml(g)}</option>`).join("");
-      renderSpecificPricesEditor();
-    }
-
-    function renderSpecificPricesEditor(){
-      const body = el("specificPricesBody");
-      const key = [el("priceBrand").value, el("priceCpu").value, el("priceGeneration").value].join("||");
-      const current = config.specificPrices[key] || {};
-      body.innerHTML = "";
-      config.services.forEach(service=>{
-        const lockedCarcaca = service.name === "Reparo de carcaça";
-        const tr = document.createElement("tr");
-        tr.innerHTML = `
-          <td>${escapeHtml(service.name)} <div class="muted">Base: ${money(service.basePrice)}</div></td>
-          <td>
-            <input type="number" min="0" step="0.01" data-specific-price="${service.id}" value="${current[service.id] ?? ""}" placeholder="${service.basePrice}" ${lockedCarcaca ? "disabled" : ""}>
-            ${lockedCarcaca ? '<div class="muted" style="margin-top:6px;">Preço automático por tabela.</div>' : ''}
-          </td>`;
-        body.appendChild(tr);
-      });
-    }
-
-    function saveSpecificPrices(){
-      const key = [el("priceBrand").value, el("priceCpu").value, el("priceGeneration").value].join("||");
-      config.specificPrices[key] = config.specificPrices[key] || {};
-      el("specificPricesBody").querySelectorAll("[data-specific-price]").forEach(input=>{
-        const id = input.getAttribute("data-specific-price");
-        const service = config.services.find(s => s.id === id);
-        if(service && service.name === "Reparo de carcaça") return;
-        const value = input.value.trim();
-        if(value === "") delete config.specificPrices[key][id];
-        else config.specificPrices[key][id] = Number(value);
-      });
-      if(!requireAdminSavePassword()) return;
-      saveConfig(); refreshAll(); fillAdminFields(); showAdminNotice("Preços específicos salvos com sucesso.", false);
-    }
-
-    function saveLinks(){
-      if(!requireAdminSavePassword()) return;
-      config.social.whatsapp = el("cfgWhatsappNumber").value.trim() || "5554999043392";
-      config.social.facebook = el("cfgFacebookLink").value.trim();
-      config.social.instagram = el("cfgInstagramLink").value.trim();
-      saveConfig();
-      refreshAll();
-      fillAdminFields();
-      renderDashboard();
-      showAdminNotice("Links e contato salvos com sucesso.", false);
-    }
-
-    function savePassword(){
-      const userValue = el("newAdminUser").value.trim();
-      const loginValue = el("newAdminPassword").value.trim();
-      const saveValue = el("newAdminSavePassword").value.trim();
-
-      if(!userValue && !loginValue && !saveValue){
-        showAdminNotice("Informe ao menos um campo para atualizar.", true);
-        return;
-      }
-      if(!requireAdminSavePassword()) return;
-
-      if(userValue) config.adminUser = userValue;
-      if(loginValue) config.adminPassword = loginValue;
-      if(saveValue) config.adminSavePassword = saveValue;
-
-      saveConfig();
-      el("adminUser").value = "";
-      el("adminPassword").value = "";
-      el("newAdminPassword").value = "";
-      el("newAdminSavePassword").value = "";
-      showAdminNotice("Credenciais atualizadas com sucesso.", false);
-    }
-
-
     function getStore(name){
       try{
         return JSON.parse(localStorage.getItem(name) || "[]");
@@ -1442,16 +1068,6 @@
 
     function setStore(name, data){
       localStorage.setItem(name, JSON.stringify(data));
-    }
-
-    function logAdminAccess(type, details){
-      const logs = getStore("techcore_access_logs");
-      logs.unshift({
-        created_at: new Date().toLocaleString("pt-BR"),
-        type,
-        details
-      });
-      setStore("techcore_access_logs", logs.slice(0, 200));
     }
 
     function registerVisit(){
@@ -1466,60 +1082,6 @@
       setStore("techcore_visits", visits.slice(0, 500));
     }
 
-    function renderDashboard(){
-      const visits = getStore("techcore_visits");
-      const sims = getStore("techcore_simulations");
-      const orders = getStore("techcore_orders");
-      const logs = getStore("techcore_access_logs");
-
-      if(el("dashVisits")) el("dashVisits").textContent = String(visits.length);
-      if(el("dashSimulations")) el("dashSimulations").textContent = String(sims.length);
-      if(el("dashSent")) el("dashSent").textContent = String(orders.length);
-
-      let total = 0;
-      orders.forEach(o => {
-        const m = String(o.total_value || "").match(/[\d\.,]+/);
-        if(m){
-          total += Number(m[0].replace(/\./g, "").replace(",", ".")) || 0;
-        }
-      });
-      if(el("dashTotalValue")) el("dashTotalValue").textContent = money(total);
-
-      const accessBody = el("accessLogBody");
-      if(accessBody){
-        if(logs.length === 0){
-          accessBody.innerHTML = '<tr><td colspan="3">Nenhum acesso registrado.</td></tr>';
-        }else{
-          accessBody.innerHTML = logs.map(item => `<tr><td>${escapeHtml(item.created_at)}</td><td>${escapeHtml(item.type)}</td><td>${escapeHtml(item.details)}</td></tr>`).join("");
-        }
-      }
-
-      const ordersBody = el("ordersTableBody");
-      if(ordersBody){
-        if(orders.length === 0){
-          ordersBody.innerHTML = '<tr><td colspan="6">Nenhum orçamento enviado ainda.</td></tr>';
-        }else{
-          ordersBody.innerHTML = orders.map(item => `<tr>
-            <td>${escapeHtml(item.created_at)}</td>
-            <td>${escapeHtml(item.name)}</td>
-            <td>${escapeHtml(item.phone)}</td>
-            <td>${escapeHtml(item.equipment)}</td>
-            <td>${escapeHtml((item.services || []).join(", "))}</td>
-            <td>${escapeHtml(item.total_value)}</td>
-          </tr>`).join("");
-        }
-      }
-    }
-
-    function requireAdminSavePassword(){
-      const typed = window.prompt("Digite a senha para salvar alterações:");
-      if(typed === null) return false;
-      if(typed !== config.adminSavePassword){
-        showAdminNotice("Senha de salvamento incorreta.", true);
-        return false;
-      }
-      return true;
-    }
 
 
 
@@ -1552,44 +1114,11 @@
       bindSocialIconLinks();
     }
 
-    el("openConfigBtn").addEventListener("click", openConfig);
-    el("closeConfigBtn").addEventListener("click", closeConfig);
-    el("adminLoginBtn").addEventListener("click", adminLogin);
-    el("addServiceBtn").addEventListener("click", addService);
-    el("saveLinksBtn").addEventListener("click", saveLinks);
-    el("savePasswordBtn").addEventListener("click", savePassword);
-    el("saveSpecificPricesBtn").addEventListener("click", saveSpecificPrices);
-
-    el("priceCpu").addEventListener("change", updateSpecificGenerationSelect);
-    el("priceBrand").addEventListener("change", renderSpecificPricesEditor);
-    el("priceGeneration").addEventListener("change", renderSpecificPricesEditor);
-
-    document.querySelectorAll(".config-tab").forEach(btn=>{
-      btn.addEventListener("click", ()=>{
-        document.querySelectorAll(".config-tab").forEach(x=>x.classList.remove("active"));
-        document.querySelectorAll(".tab-panel").forEach(x=>x.classList.remove("active"));
-        btn.classList.add("active");
-        el(btn.dataset.tab).classList.add("active");
-      });
-    });
-
-    
-    document.addEventListener("keydown", (e)=>{
-      if(e.ctrlKey && e.altKey && (e.key === "k" || e.key === "K")){
-        e.preventDefault();
-        openConfig();
-      }
-    });
-
-
-    el("configModal").addEventListener("click", (e)=>{
-      if(e.target === el("configModal")) closeConfig();
     });
 
     registerVisit();
     refreshAll();
-    renderDashboard();
-  </script>
+    </script>
 <style>body{padding-bottom:84px}</style>
 <a href="https://wa.me/5554999043392?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Infotek%20Solu%C3%A7%C3%B5es%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp" style="position:fixed;left:14px;right:14px;bottom:14px;z-index:999;background:#16a34a;color:#fff;text-align:center;padding:15px;border-radius:14px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.45)">💬 Pedir orçamento no WhatsApp</a>
 
