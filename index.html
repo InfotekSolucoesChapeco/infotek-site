@@ -1015,7 +1015,7 @@
     function saveConfig(){ localStorage.setItem("techcore_config", JSON.stringify(config)); }
 
     let config = getConfig();
-    let adminAuthenticated = false;
+    
     const el = (id) => document.getElementById(id);
 
     function money(v){ return Number(v || 0).toLocaleString("pt-BR",{style:"currency",currency:"BRL"}); }
@@ -1114,7 +1114,6 @@
       bindSocialIconLinks();
     }
 
-    });
 
     registerVisit();
     refreshAll();
