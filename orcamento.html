@@ -119,22 +119,22 @@ var WA = "5554999043392";
 var state = {device:"", deviceLabel:"", defect:"", defectLabel:"", plan:"", planLabel:"", price:"", model:"", since:"", tried:""};
 var DEFECTS = {
   notebook: [
-    ["formatacao","Lento, travando ou quero formatar","Formatação a partir de R$ 100"],
-    ["esquentando","Esquentando, barulhento ou desligando","Limpeza interna R$ 150"],
+    ["formatacao","Lento, travando ou quero formatar","Formatação preço fechado: sem backup R$ 100 · com backup R$ 150"],
+    ["esquentando","Esquentando, barulhento ou desligando","Limpeza interna + pasta térmica R$ 150 fechado · combo formatação+backup+limpeza R$ 220"],
     ["nao-liga","Não liga ou sem vídeo","Placa-mãe / microsolda a partir de R$ 250 — valor final após avaliação"],
-    ["tela","Tela quebrada, trincada ou sem imagem","Troca de tela a partir de R$ 450 — valor final após avaliação do modelo"],
-    ["dobradica","Dobradiça ou carcaça quebrada","Reparo a partir de R$ 180 — valor final após avaliação"],
+    ["dobradica","Recuperação e reconstrução de carcaça e dobradiça, sem troca da peça","R$ 250 fechado"],["tela","Tela quebrada, trincada ou sem imagem","Troca de tela a partir de R$ 450 — valor final após avaliação do modelo"],
+    ["dobradica","Recuperação e reconstrução de carcaça e dobradiça, sem troca da peça","R$ 250 fechado"],
     ["dados","Perdi arquivos / não consigo acessar","Recuperação de dados a partir de R$ 200 — valor final após diagnóstico"],
     ["upgrade","Quero deixar mais rápido (SSD/RAM)","Upgrade a partir de R$ 250, com formatação"],
-    ["outro","Outro defeito","Diagnóstico na bancada R$ 80"]
+    ["outro","Outro defeito","Diagnóstico na bancada R$ 80 — abatido se aprovar o serviço"]
   ],
   computador: [
-    ["formatacao","Lento, travando ou quero formatar","Formatação a partir de R$ 100"],
-    ["esquentando","Esquentando ou desligando","Limpeza interna R$ 150"],
+    ["formatacao","Lento, travando ou quero formatar","Formatação preço fechado: sem backup R$ 100 · com backup R$ 150"],
+    ["esquentando","Esquentando ou desligando","Limpeza interna + pasta térmica R$ 150 fechado · combo formatação+backup+limpeza R$ 220"],
     ["nao-liga","Não liga ou sem vídeo","Placa-mãe / reparo a partir de R$ 250 — valor final após avaliação"],
     ["dados","Perdi arquivos / não consigo acessar","Recuperação de dados a partir de R$ 200 — valor final após diagnóstico"],
     ["upgrade","Quero deixar mais rápido (SSD/RAM)","Upgrade a partir de R$ 250, com formatação"],
-    ["outro","Outro defeito","Diagnóstico na bancada R$ 80"]
+    ["outro","Outro defeito","Diagnóstico na bancada R$ 80 — abatido se aprovar o serviço"]
   ],
   tv: [
     ["tv-sem-imagem","Tem som, mas sem imagem","Diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação"],
@@ -145,22 +145,22 @@ var DEFECTS = {
   eletro: [
     ["eletro-nao-liga","Não liga","Conserto a partir de R$ 100 — valor final após avaliação"],
     ["eletro-nao-esquenta","Liga, mas não esquenta / não funciona direito","Conserto a partir de R$ 100 — valor final após avaliação"],
-    ["outro","Outro defeito","Diagnóstico na bancada R$ 80"]
+    ["outro","Outro defeito","Diagnóstico na bancada R$ 80 — abatido se aprovar o serviço"]
   ],
   outro: [
-    ["outro","Preciso de diagnóstico","Diagnóstico na bancada R$ 80"],
-    ["visita","Quero visita técnica em Chapecó","Visita técnica R$ 60"]
+    ["outro","Preciso de diagnóstico","Diagnóstico na bancada R$ 80 — abatido se aprovar o serviço"],
+    ["visita","Quero visita técnica em Chapecó","Visita técnica em Chapecó R$ 60 fechado"],["suporte-mensal","Suporte mensal para pequenas empresas","R$ 150/mês — preço fechado"]
   ]
 };
 var PLANS = {
   formatacao: [["sem-backup","Formatação sem backup","R$ 100"],["com-backup","Formatação com backup dos arquivos","R$ 150"],["combo","Combo: formatação + backup + limpeza interna","R$ 220"]],
   esquentando: [["limpeza","Limpeza interna + pasta térmica","R$ 150"],["combo","Combo: limpeza + formatação + backup","R$ 220"]],
-  upgrade: [["ssd120","SSD 120 GB + formatação","R$ 250"],["ssd240","SSD 240 GB + formatação","R$ 350"],["ssd480","SSD 480 GB + formatação","R$ 540"],["ram4","Memória RAM 4 GB + formatação","R$ 240"],["ram8","Memória RAM 8 GB + formatação","R$ 340"],["ram16","Memória RAM 16 GB + formatação","R$ 590"]]
+  upgrade: [["ssd120","SSD 120 GB + formatação","R$ 250"],["ssd240","SSD 240 GB + formatação","R$ 350"],["ssd480","SSD 480 GB + formatação","R$ 540"],["ram4","Memória RAM 4 GB + formatação","R$ 300"],["ram8","Memória RAM 8 GB + formatação","R$ 490"],["ram16","Memória RAM 16 GB + formatação","R$ 890"]]
 };
 var PRICES = {
   "nao-liga":"a partir de R$ 250 — valor final confirmado após avaliação do aparelho (varia conforme modelo e defeito)","tela":"a partir de R$ 450 — valor final confirmado após avaliação do modelo","dobradica":"a partir de R$ 180 — valor final após avaliação",
   "dados":"a partir de R$ 200 — valor final após diagnóstico","outro":"diagnóstico na bancada R$ 80, abatido se aprovar o reparo",
-  "visita":"R$ 60","tv-sem-imagem":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
+  "visita":"R$ 60 fechado","dobradica":"R$ 250 fechado","suporte-mensal":"R$ 150/mês","tv-sem-imagem":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
   "tv-nao-liga":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
   "tv-linhas":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
   "eletro-nao-liga":"a partir de R$ 100 — valor final após avaliação","eletro-nao-esquenta":"a partir de R$ 100 — valor final após avaliação"
