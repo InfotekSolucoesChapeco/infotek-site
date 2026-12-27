@@ -109,7 +109,7 @@ input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px soli
 </div></main>
 
 <footer><div class="container">
-<p><strong style="color:#fff">Infotek Soluções</strong> — assistência técnica em Chapecó – SC. Atendimento pelo WhatsApp. Segunda a sábado, das 9h às 18h30; domingo, das 14h às 17h.</p>
+<p><strong style="color:#fff">Infotek Soluções</strong> — assistência técnica em Chapecó – SC. Atendimento pelo WhatsApp. Terça a sexta, 9h–12h e 13h30–18h30; sábado, 9h–12h.</p>
 <p><a href="index.html">Página inicial</a> · <a href="orcamento.html">Orçamento online</a> · <a href="https://www.instagram.com/infotek.chapeco/" target="_blank" rel="noopener">Instagram @infotek.chapeco</a></p>
 </div></footer>
 <a class="float-wa" href="https://wa.me/5554999043392?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Infotek%20Solu%C3%A7%C3%B5es%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">💬 Pedir orçamento no WhatsApp</a>
@@ -119,22 +119,22 @@ var WA = "5554999043392";
 var state = {device:"", deviceLabel:"", defect:"", defectLabel:"", plan:"", planLabel:"", price:"", model:"", since:"", tried:""};
 var DEFECTS = {
   notebook: [
-    ["formatacao","Lento, travando ou quero formatar","Formatação preço fechado: sem backup R$ 100 · com backup R$ 150"],
-    ["esquentando","Esquentando, barulhento ou desligando","Limpeza interna + pasta térmica R$ 150 fechado · combo formatação+backup+limpeza R$ 220"],
+    ["formatacao","Lento, travando ou quero formatar","Formatação a partir de R$ 100"],
+    ["esquentando","Esquentando, barulhento ou desligando","Limpeza interna R$ 150"],
     ["nao-liga","Não liga ou sem vídeo","Placa-mãe / microsolda a partir de R$ 250 — valor final após avaliação"],
     ["tela","Tela quebrada, trincada ou sem imagem","Troca de tela a partir de R$ 450 — valor final após avaliação do modelo"],
-    ["dobradica","Recuperação e reconstrução de carcaça e dobradiça, sem troca da peça","R$ 250 fechado"],
+    ["dobradica","Dobradiça ou carcaça quebrada","Recuperação e reconstrução sem troca da peça: R$ 250 fechado"],
     ["dados","Perdi arquivos / não consigo acessar","Recuperação de dados a partir de R$ 200 — valor final após diagnóstico"],
     ["upgrade","Quero deixar mais rápido (SSD/RAM)","Upgrade a partir de R$ 250, com formatação"],
-    ["outro","Outro defeito","Diagnóstico na bancada R$ 80 — abatido se aprovar o serviço"]
+    ["outro","Outro defeito","Diagnóstico na bancada R$ 80"]
   ],
   computador: [
-    ["formatacao","Lento, travando ou quero formatar","Formatação preço fechado: sem backup R$ 100 · com backup R$ 150"],
-    ["esquentando","Esquentando ou desligando","Limpeza interna + pasta térmica R$ 150 fechado · combo formatação+backup+limpeza R$ 220"],
+    ["formatacao","Lento, travando ou quero formatar","Formatação a partir de R$ 100"],
+    ["esquentando","Esquentando ou desligando","Limpeza interna R$ 150"],
     ["nao-liga","Não liga ou sem vídeo","Placa-mãe / reparo a partir de R$ 250 — valor final após avaliação"],
     ["dados","Perdi arquivos / não consigo acessar","Recuperação de dados a partir de R$ 200 — valor final após diagnóstico"],
     ["upgrade","Quero deixar mais rápido (SSD/RAM)","Upgrade a partir de R$ 250, com formatação"],
-    ["outro","Outro defeito","Diagnóstico na bancada R$ 80 — abatido se aprovar o serviço"]
+    ["outro","Outro defeito","Diagnóstico na bancada R$ 80"]
   ],
   tv: [
     ["tv-sem-imagem","Tem som, mas sem imagem","Diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação"],
@@ -145,11 +145,11 @@ var DEFECTS = {
   eletro: [
     ["eletro-nao-liga","Não liga","Conserto a partir de R$ 100 — valor final após avaliação"],
     ["eletro-nao-esquenta","Liga, mas não esquenta / não funciona direito","Conserto a partir de R$ 100 — valor final após avaliação"],
-    ["outro","Outro defeito","Diagnóstico na bancada R$ 80 — abatido se aprovar o serviço"]
+    ["outro","Outro defeito","Diagnóstico na bancada R$ 80"]
   ],
   outro: [
-    ["outro","Preciso de diagnóstico","Diagnóstico na bancada R$ 80 — abatido se aprovar o serviço"],
-    ["visita","Quero visita técnica em Chapecó","Visita técnica em Chapecó R$ 60 fechado"],["suporte-mensal","Suporte mensal para pequenas empresas","R$ 150/mês — preço fechado"]
+    ["outro","Preciso de diagnóstico","Diagnóstico na bancada R$ 80"],
+    ["visita","Quero visita técnica em Chapecó","Visita técnica R$ 60"]
   ]
 };
 var PLANS = {
@@ -158,9 +158,9 @@ var PLANS = {
   upgrade: [["ssd120","SSD 120 GB + formatação","R$ 250"],["ssd240","SSD 240 GB + formatação","R$ 350"],["ssd480","SSD 480 GB + formatação","R$ 540"],["ram4","Memória RAM 4 GB + formatação","R$ 300"],["ram8","Memória RAM 8 GB + formatação","R$ 490"],["ram16","Memória RAM 16 GB + formatação","R$ 890"]]
 };
 var PRICES = {
-  "nao-liga":"a partir de R$ 250 — valor final confirmado após avaliação do aparelho (varia conforme modelo e defeito)","tela":"a partir de R$ 450 — valor final confirmado após avaliação do modelo","dobradica":"a partir de R$ 180 — valor final após avaliação",
+  "nao-liga":"a partir de R$ 250 — valor final confirmado após avaliação do aparelho (varia conforme modelo e defeito)","tela":"a partir de R$ 450 — valor final confirmado após avaliação do modelo","dobradica":"R$ 250 fechado — recuperação e reconstrução sem troca da peça",
   "dados":"a partir de R$ 200 — valor final após diagnóstico","outro":"diagnóstico na bancada R$ 80, abatido se aprovar o reparo",
-  "visita":"R$ 60 fechado","dobradica":"R$ 250 fechado","suporte-mensal":"R$ 150/mês","tv-sem-imagem":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
+  "visita":"R$ 60","tv-sem-imagem":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
   "tv-nao-liga":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
   "tv-linhas":"diagnóstico R$ 80 · reparo a partir de R$ 300 — valor final após avaliação",
   "eletro-nao-liga":"a partir de R$ 100 — valor final após avaliação","eletro-nao-esquenta":"a partir de R$ 100 — valor final após avaliação"
@@ -208,7 +208,7 @@ function finish(){
   if(state.tried) lines.push("Já tentou: "+state.tried);
   el("summary").innerHTML = lines.map(function(l){return "<li>"+l.replace(/</g,"&lt;")+"</li>";}).join("");
   el("resultPrice").textContent = state.price;
-  var complex = ["nao-liga","tela","dados","tv-sem-imagem","tv-nao-liga","tv-linhas","eletro-nao-liga","eletro-nao-esquenta"].indexOf(state.defect) !== -1;
+  var complex = ["nao-liga","tela","dobradica","dados","tv-sem-imagem","tv-nao-liga","tv-linhas","eletro-nao-liga","eletro-nao-esquenta"].indexOf(state.defect) !== -1;
   el("resultNote").textContent = complex
     ? "Esse é o valor mínimo. O orçamento final é confirmado depois da avaliação do aparelho, sem compromisso — varia conforme modelo e defeito. O diagnóstico na bancada custa R$ 80 e é abatido se você aprovar o reparo. Visita técnica em Chapecó: R$ 60."
     : "Preço fechado para este serviço. O diagnóstico na bancada custa R$ 80 e é abatido se você aprovar o reparo. Visita técnica em Chapecó: R$ 60.";
